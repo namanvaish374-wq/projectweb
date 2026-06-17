@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airtel Recharge Sheet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="recharge-panel">
+      <div class="brand-bar">
+        <div class="brand-mark">airtel</div>
+        <div>
+          <h1>Airtel Recharge Sheet</h1>
+          <p>Prepaid plans in Indian Rupees</p>
+        </div>
+      </div>
+
+      <form class="recharge-form" id="rechargeForm">
+        <label for="mobileNumber">Mobile Number</label>
+        <div class="number-row">
+          <span>+91</span>
+          <input type="tel" id="mobileNumber" maxlength="10" placeholder="Enter 10 digit number">
+        </div>
+
+        <div class="tabs" aria-label="Plan categories">
+          <button type="button" class="tab active" data-category="all">All</button>
+          <button type="button" class="tab" data-category="popular">Popular</button>
+          <button type="button" class="tab" data-category="data">Data</button>
+          <button type="button" class="tab" data-category="annual">Annual</button>
+        </div>
+
+        <div class="plans" id="plansList"></div>
+
+        <aside class="summary">
+          <h2>Selected Recharge</h2>
+          <div class="summary-line">
+            <span>Plan</span>
+            <strong id="selectedPlan">Not selected</strong>
+          </div>
+          <div class="summary-line">
+            <span>Validity</span>
+            <strong id="selectedValidity">-</strong>
+          </div>
+          <div class="summary-line total">
+            <span>Payable Amount</span>
+            <strong id="selectedAmount">₹0</strong>
+          </div>
+          <button type="submit" class="pay-button">Proceed to Recharge</button>
+          <p class="message" id="message"></p>
+        </aside>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
